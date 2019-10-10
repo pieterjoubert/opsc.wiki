@@ -8,7 +8,7 @@ This Wiki provides explanations of what the code is doing in the various applica
 
 # Table of Contents
 
-1. Using Github
+1. [Using Github](https://github.com/pieterjoubert/opsc/wiki/Using-Github)
 2. StarSucks Application
 3. Weather Application
 4. BirdGame Application
