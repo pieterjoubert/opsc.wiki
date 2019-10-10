@@ -6,6 +6,7 @@ You can do this using the *desktop* github application, available at [Github Des
 
 Or you can download git for windows from [git download.](https://git-scm.com/download/win)
 
-1. Clone the repository using github desktop (select File -> Clone Repository), or run the clone command in git-bash:
+1. Clone the repository using github desktop (select File -> Clone Repository), or
+2. Run the `clone` command in git-bash:
 `git clone https://github.com/pieterjoubert/opsc` (Make sure you are in the directory where you want the files to be cloned to).
 
