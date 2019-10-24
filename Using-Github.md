@@ -9,4 +9,7 @@ Or you can download git for windows from [git download.](https://git-scm.com/dow
 1. Clone the repository using github desktop (select File -> Clone Repository), or
 2. Run the `clone` command in git-bash:
 `git clone https://github.com/pieterjoubert/opsc` (Make sure you are in the directory where you want the files to be cloned to).
+3. Open the *cloned* local copy of the repository in your IDE of choice.
+
+
 
